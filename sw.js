@@ -2,7 +2,7 @@
 // Garde l'appli et ses polices sur l'appareil, pour qu'elle s'ouvre sans internet.
 // Les textes ne passent jamais par ici : ils restent dans le stockage du navigateur.
 // Les demandes à l'IA (clé API ou IA locale) ne sont pas interceptées.
-const VERSION = '4cc3ad7b4a';
+const VERSION = 'e2fd6be8df';
 const APP = 'atelier-app-' + VERSION;
 const FONTS = 'atelier-fonts';
 const CORE = ['./', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png',
